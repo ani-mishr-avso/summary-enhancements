@@ -1,0 +1,29 @@
+speaker_labeller:
+  model_name: "openai/gpt-oss-120b"
+  temperature: 0.5
+  prompt_name: "speaker_labeller"
+
+summarizer:
+  model_name: "openai/gpt-oss-120b"
+  temperature: 0.5
+  prompt_name: "summarizer"
+
+sentiment_analyzer:
+  sentiment_model: "cardiffnlp/twitter-roberta-base-sentiment-latest"
+  span_model: "mrm8488/t5-base-finetuned-span-sentiment-extraction"
+  model_name: "openai/gpt-oss-120b"
+  temperature: 0.5
+  prompt_name: "sentiment_analysis"
+
+competitors:
+  - Clari
+  - Gong
+  - Chorus
+  - Boostup
+  - PeopleAI
+  - Einstein
+  - Tableau
+  - Troops
+  - Revenue IO
+  - Kluster
+  - Gainsight

@@ -1,0 +1,9 @@
+*.pdf
+*.json
+*.txt
+*/__pycache__/
+.env
+.venv/
+*.ipynb_checkpoints/
+*.ipynb
+*.DS_Store
